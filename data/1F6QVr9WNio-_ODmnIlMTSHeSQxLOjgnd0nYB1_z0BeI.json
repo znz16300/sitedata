@@ -1480,9 +1480,9 @@
   "Розділ": "Діяльність",
   "Тип (1 - картки, 2- абзаци)": "1",
   "Абзац": "Профорієнтація",
-  "Фото": "https://znz16300.github.io/career/illustrations/hero.svg",
+  "Фото": "./assets/images/proforient.jpg",
   "Ширина малюнка (%)": "",
-  "Кнопка з посиланням": "./assets/images/proforient.jpg"
+  "Кнопка з посиланням": "https://znz16300.github.io/career/"
  },
  {
   "id": "165",
